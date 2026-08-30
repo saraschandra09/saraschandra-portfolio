@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Saraschandra Pathakota – Computer Science & Engineering student at KL University specializing in Cloud-Native Software Engineering. Portfolio showcasing Java, Spring Boot, React.js, AWS, and Kubernetes expertise." />
+  <meta name="keywords" content="Saraschandra Pathakota, Software Developer, Cloud Engineer, Java, Spring Boot, React, KL University, Portfolio" />
+  <meta name="author" content="Saraschandra Pathakota" />
+  <meta property="og:title" content="Saraschandra Pathakota | Software Developer Portfolio" />
+  <meta property="og:description" content="Cloud-Native Software Engineering student with expertise in Java, Spring Boot, React.js, AWS & Kubernetes." />
+  <meta property="og:type" content="website" />
+  <title>Saraschandra Pathakota | Software Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link" aria-label="Home">
+        <span class="logo-brackets">&lt;</span>SP<span class="logo-brackets">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#certifications" class="nav-link" id="nav-certs">Certifications</a></li>
+        <li><a href="#achievements" class="nav-link" id="nav-achievements">Achievements</a></li>
+      </ul>
+      <a href="mailto:2300031205cseh@gmail.com" class="nav-cta" id="nav-cta-btn">Hire Me</a>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile-menu" id="nav-mobile-menu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="mobile-nav-link" id="mnav-about">About</a></li>
+        <li><a href="#education" class="mobile-nav-link" id="mnav-education">Education</a></li>
+        <li><a href="#skills" class="mobile-nav-link" id="mnav-skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" id="mnav-projects">Projects</a></li>
+        <li><a href="#certifications" class="mobile-nav-link" id="mnav-certs">Certifications</a></li>
+        <li><a href="#achievements" class="mobile-nav-link" id="mnav-achievements">Achievements</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO / SECTION 1: PROFESSIONAL SUMMARY ========== -->
+  <section id="hero" class="hero-section" aria-label="Professional Summary">
+    <div class="hero-bg-overlay"></div>
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <div class="hero-content">
+
+      <!-- LEFT: Text Content -->
+      <div class="hero-text" id="hero-text">
+        <div class="hero-badge" id="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+
+        <p class="hero-greeting" id="hero-greeting">Hello, World! I'm</p>
+        <h1 class="hero-name" id="hero-name">
+          <span class="name-first">Saraschandra</span>
+          <span class="name-last">Pathakota</span>
+        </h1>
+
+        <div class="hero-role" id="hero-role">
+          <span class="role-prefix">I build</span>
+          <span class="role-text" id="role-typewriter"></span>
+          <span class="role-cursor" aria-hidden="true">|</span>
+        </div>
+
+        <p class="hero-summary" id="hero-summary">
+          Computer Science &amp; Engineering student at <strong>KL University</strong> with a specialization in 
+          <strong>Cloud-Native Software Engineering</strong>. Strong expertise in Java, Data Structures &amp; 
+          Algorithms, and object-oriented programming. Hands-on experience in building <strong>scalable, secure, 
+          high-performance applications</strong>. Proficient in Spring Boot, RESTful APIs, AWS, and Kubernetes. 
+          Seeking roles in <strong>software development, cloud engineering, and backend development</strong>.
+        </p>
+
+        <div class="hero-stats" id="hero-stats" role="list" aria-label="Key statistics">
+          <div class="stat-card" role="listitem">
+            <span class="stat-number" data-target="9.2">0</span>
+            <span class="stat-unit">CGPA</span>
+            <span class="stat-label">Academic Excellence</span>
+          </div>
+          <div class="stat-card" role="listitem">
+            <span class="stat-number" data-target="3">0</span>
+            <span class="stat-unit">+</span>
+            <span class="stat-label">Major Projects</span>
+          </div>
+          <div class="stat-card" role="listitem">
+            <span class="stat-number" data-target="4">0</span>
+            <span class="stat-unit">+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+
+        <div class="hero-actions" id="hero-actions">
+          <a href="#projects" class="btn-primary" id="btn-view-work">View My Work</a>
+          <a href="mailto:2300031205cseh@gmail.com" class="btn-secondary" id="btn-contact">Get In Touch</a>
+        </div>
+
+        <div class="hero-social" id="hero-social" role="list" aria-label="Contact links">
+          <a href="mailto:2300031205cseh@gmail.com" class="social-link" id="social-email" role="listitem" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>2300031205cseh@gmail.com</span>
+          </a>
+          <a href="tel:+916300397886" class="social-link" id="social-phone" role="listitem" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.64 3.45 2 2 0 0 1 3.62 1h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.85a16 16 0 0 0 6.29 6.29l.94-.94a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>+91 6300397886</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Profile Photo -->
+      <div class="hero-photo-wrapper" id="hero-photo-wrapper" aria-hidden="true">
+        <div class="hero-photo-outer-ring"></div>
+        <div class="hero-photo-inner-ring"></div>
+        <div class="hero-photo-container">
+          <img
+            src="profile.jpg"
+            alt="Saraschandra Pathakota — Software Developer"
+            class="hero-photo"
+            id="hero-profile-img"
+            loading="eager"
+            draggable="false"
+          />
+        </div>
+        <!-- Decorative floating badges -->
+        <div class="hero-photo-badge hero-photo-badge--top" aria-hidden="true">
+          <span>☕</span> Java Dev
+        </div>
+        <div class="hero-photo-badge hero-photo-badge--bottom" aria-hidden="true">
+          <span>☁️</span> Cloud Native
+        </div>
+        <!-- Orbit dots -->
+        <div class="orbit-dot orbit-dot--1" aria-hidden="true"></div>
+        <div class="orbit-dot orbit-dot--2" aria-hidden="true"></div>
+        <div class="orbit-dot orbit-dot--3" aria-hidden="true"></div>
+      </div>
+
+    </div>
+
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 2: EDUCATION ========== -->
+  <section id="education" class="section" aria-labelledby="education-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Background</span>
+        <h2 class="section-title" id="education-heading">Education</h2>
+        <p class="section-subtitle">Academic journey that shaped my technical foundation</p>
+      </div>
+
+      <div class="education-timeline" id="education-timeline" role="list">
+
+        <!-- KL University -->
+        <div class="edu-card edu-card--active" role="listitem" id="edu-klu">
+          <div class="edu-card-left">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div class="edu-connector" aria-hidden="true"></div>
+          </div>
+          <div class="edu-card-right">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">B.Tech — Computer Science &amp; Engineering</h3>
+                <p class="edu-institution">KL University</p>
+                <p class="edu-spec">Specialization: Cloud-Native Software Engineering</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">Jun 2023 – Present</span>
+                <span class="edu-score edu-score--gold">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  CGPA: 9.2
+                </span>
+              </div>
+            </div>
+            <div class="edu-highlights">
+              <span class="edu-tag">Cloud Native</span>
+              <span class="edu-tag">Backend Engineering</span>
+              <span class="edu-tag">DSA</span>
+              <span class="edu-tag">Software Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Narayana Junior College -->
+        <div class="edu-card" role="listitem" id="edu-narayana">
+          <div class="edu-card-left">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h18"/></svg>
+            </div>
+            <div class="edu-connector" aria-hidden="true"></div>
+          </div>
+          <div class="edu-card-right">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Intermediate — MPC</h3>
+                <p class="edu-institution">Narayana Junior College</p>
+                <p class="edu-spec">Mathematics, Physics &amp; Chemistry</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">Jun 2021 – Apr 2023</span>
+                <span class="edu-score edu-score--silver">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  90.5%
+                </span>
+              </div>
+            </div>
+            <div class="edu-highlights">
+              <span class="edu-tag">Mathematics</span>
+              <span class="edu-tag">Physics</span>
+              <span class="edu-tag">Chemistry</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sri Krishna High School -->
+        <div class="edu-card" role="listitem" id="edu-school">
+          <div class="edu-card-left">
+            <div class="edu-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            </div>
+          </div>
+          <div class="edu-card-right">
+            <div class="edu-header">
+              <div>
+                <h3 class="edu-degree">Secondary School — 10th Class</h3>
+                <p class="edu-institution">Sri Krishna EM High School</p>
+                <p class="edu-spec">State Board of Secondary Education</p>
+              </div>
+              <div class="edu-meta">
+                <span class="edu-period">Jun 2020 – Mar 2021</span>
+                <span class="edu-score edu-score--bronze">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  598/600
+                </span>
+              </div>
+            </div>
+            <div class="edu-highlights">
+              <span class="edu-tag">Top Performer</span>
+              <span class="edu-tag">99.67%</span>
+              <span class="edu-tag">Near Perfect Score</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 3: TECHNICAL SKILLS ========== -->
+  <section id="skills" class="section section--alt" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Toolkit</span>
+        <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+        <p class="section-subtitle">Technologies and tools I use to build great software</p>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+
+        <!-- Languages -->
+        <div class="skill-category" id="skill-languages">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip skill-chip--primary" id="skill-java">
+              <span class="skill-chip-icon">☕</span> Java
+            </div>
+            <div class="skill-chip skill-chip--primary" id="skill-c">
+              <span class="skill-chip-icon">⚡</span> C
+            </div>
+            <div class="skill-chip skill-chip--primary" id="skill-js">
+              <span class="skill-chip-icon">🟨</span> JavaScript
+            </div>
+            <div class="skill-chip skill-chip--primary" id="skill-mysql">
+              <span class="skill-chip-icon">🗄️</span> MySQL
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="skill-category" id="skill-frameworks">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Frameworks</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip skill-chip--secondary" id="skill-spring">
+              <span class="skill-chip-icon">🍃</span> Spring Boot
+            </div>
+            <div class="skill-chip skill-chip--secondary" id="skill-react">
+              <span class="skill-chip-icon">⚛️</span> React.js
+            </div>
+            <div class="skill-chip skill-chip--secondary" id="skill-tailwind">
+              <span class="skill-chip-icon">🎨</span> Tailwind CSS
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud & DevOps -->
+        <div class="skill-category" id="skill-devops">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3>Cloud &amp; DevOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip skill-chip--accent" id="skill-aws">
+              <span class="skill-chip-icon">☁️</span> AWS
+            </div>
+            <div class="skill-chip skill-chip--accent" id="skill-k8s">
+              <span class="skill-chip-icon">⎈</span> Kubernetes
+            </div>
+            <div class="skill-chip skill-chip--accent" id="skill-docker">
+              <span class="skill-chip-icon">🐳</span> Docker
+            </div>
+            <div class="skill-chip skill-chip--accent" id="skill-jenkins">
+              <span class="skill-chip-icon">🔧</span> Jenkins
+            </div>
+            <div class="skill-chip skill-chip--accent" id="skill-cicd">
+              <span class="skill-chip-icon">🔄</span> CI/CD Pipelines
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-category" id="skill-tools">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Tools</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip skill-chip--warning" id="skill-postman">
+              <span class="skill-chip-icon">📮</span> Postman
+            </div>
+            <div class="skill-chip skill-chip--warning" id="skill-github">
+              <span class="skill-chip-icon">🐙</span> GitHub Actions
+            </div>
+            <div class="skill-chip skill-chip--warning" id="skill-tomcat">
+              <span class="skill-chip-icon">🐱</span> Apache Tomcat
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category skill-category--wide" id="skill-soft">
+          <div class="skill-category-header">
+            <div class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip skill-chip--soft" id="skill-problem">💡 Problem Solving</div>
+            <div class="skill-chip skill-chip--soft" id="skill-leadership">🚀 Leadership</div>
+            <div class="skill-chip skill-chip--soft" id="skill-collab">🤝 Team Collaboration</div>
+            <div class="skill-chip skill-chip--soft" id="skill-time">⏰ Time Management</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 4: PROJECTS ========== -->
+  <section id="projects" class="section" aria-labelledby="projects-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title" id="projects-heading">Projects</h2>
+        <p class="section-subtitle">Real-world applications demonstrating full-stack expertise</p>
+      </div>
+
+      <div class="projects-grid" id="projects-grid" role="list">
+
+        <!-- Job Portal -->
+        <article class="project-card" role="listitem" id="project-jobportal">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-header">
+            <div class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+            </div>
+            <div class="project-period">Jan 2025 – Mar 2025</div>
+          </div>
+          <h3 class="project-title">Job Portal Application</h3>
+          <p class="project-description">
+            Developed a full-stack job portal application in collaboration with college faculty, delivering end-to-end functionality with a clean and scalable architecture. Features include user registration, profile creation, recruiter job postings, application tracking, and admin management.
+          </p>
+          <div class="project-tech" aria-label="Technologies used">
+            <span class="tech-badge" id="proj1-vite">Vite + React</span>
+            <span class="tech-badge" id="proj1-spring">Spring Boot</span>
+            <span class="tech-badge" id="proj1-mysql">MySQL</span>
+            <span class="tech-badge" id="proj1-rest">RESTful APIs</span>
+          </div>
+          <div class="project-features">
+            <div class="project-feature"><span class="feature-dot"></span>End-to-end full-stack architecture</div>
+            <div class="project-feature"><span class="feature-dot"></span>Role-based access (Admin, Recruiter, Applicant)</div>
+            <div class="project-feature"><span class="feature-dot"></span>Real-time application tracking</div>
+          </div>
+        </article>
+
+        <!-- Ecommerce -->
+        <article class="project-card project-card--featured" role="listitem" id="project-ecommerce">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-header">
+            <div class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </div>
+            <div class="project-period">Jul 2025 – Sep 2025</div>
+            <span class="project-badge-featured">Latest</span>
+          </div>
+          <h3 class="project-title">E-Commerce Fashion Platform</h3>
+          <p class="project-description">
+            Built a full-featured e-commerce fashion website with product listings, cart management, secure checkout, and responsive UI, ensuring smooth user experience across devices. Implemented a complete CI/CD pipeline automating build, testing, and deployment.
+          </p>
+          <div class="project-tech" aria-label="Technologies used">
+            <span class="tech-badge" id="proj2-git">Git</span>
+            <span class="tech-badge" id="proj2-jenkins">Jenkins</span>
+            <span class="tech-badge" id="proj2-tomcat">Apache Tomcat</span>
+            <span class="tech-badge" id="proj2-cicd">CI/CD</span>
+          </div>
+          <div class="project-features">
+            <div class="project-feature"><span class="feature-dot"></span>Product listings &amp; cart management</div>
+            <div class="project-feature"><span class="feature-dot"></span>Automated CI/CD pipeline</div>
+            <div class="project-feature"><span class="feature-dot"></span>Responsive across all devices</div>
+          </div>
+        </article>
+
+        <!-- Online Banking -->
+        <article class="project-card" role="listitem" id="project-banking">
+          <div class="project-card-glow" aria-hidden="true"></div>
+          <div class="project-header">
+            <div class="project-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <div class="project-period">Oct 2024 – Dec 2024</div>
+          </div>
+          <h3 class="project-title">Online Banking System</h3>
+          <p class="project-description">
+            Developed a full-stack online banking system enabling secure user authentication, account management, fund transfers, and transaction history. Implemented RESTful APIs, real-time data handling, and robust backend logic ensuring data security and scalability.
+          </p>
+          <div class="project-tech" aria-label="Technologies used">
+            <span class="tech-badge" id="proj3-react">React</span>
+            <span class="tech-badge" id="proj3-vite">Vite</span>
+            <span class="tech-badge" id="proj3-spring">Spring Boot</span>
+            <span class="tech-badge" id="proj3-mysql">MySQL</span>
+          </div>
+          <div class="project-features">
+            <div class="project-feature"><span class="feature-dot"></span>Secure authentication &amp; authorization</div>
+            <div class="project-feature"><span class="feature-dot"></span>Real-time transaction handling</div>
+            <div class="project-feature"><span class="feature-dot"></span>Scalable backend with Spring Boot</div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 5: CERTIFICATIONS ========== -->
+  <section id="certifications" class="section section--alt" aria-labelledby="certs-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Professional Validation</span>
+        <h2 class="section-title" id="certs-heading">Certifications</h2>
+        <p class="section-subtitle">Industry-recognized credentials validating my expertise</p>
+      </div>
+
+      <div class="certs-grid" id="certs-grid" role="list">
+
+        <div class="cert-card" role="listitem" id="cert-aviatrix">
+          <div class="cert-ribbon" aria-hidden="true"></div>
+          <div class="cert-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">Multi Cloud Network Associate</h3>
+            <p class="cert-issuer">Aviatrix</p>
+            <span class="cert-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              June 2025
+            </span>
+          </div>
+          <div class="cert-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="cert-card" role="listitem" id="cert-oracle">
+          <div class="cert-ribbon" aria-hidden="true"></div>
+          <div class="cert-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8l4 4-4 4-4-4 4-4z"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">Certified Foundations Associate</h3>
+            <p class="cert-issuer">Oracle Cloud</p>
+            <span class="cert-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              April 2025
+            </span>
+          </div>
+          <div class="cert-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="cert-card" role="listitem" id="cert-automation">
+          <div class="cert-ribbon" aria-hidden="true"></div>
+          <div class="cert-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">Certified Essential Automation Professional</h3>
+            <p class="cert-issuer">Automation Institute</p>
+            <span class="cert-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              January 2026
+            </span>
+          </div>
+          <div class="cert-glow" aria-hidden="true"></div>
+        </div>
+
+        <div class="cert-card" role="listitem" id="cert-cambridge">
+          <div class="cert-ribbon" aria-hidden="true"></div>
+          <div class="cert-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-title">Linguaskill Certification</h3>
+            <p class="cert-issuer">Cambridge University</p>
+            <span class="cert-date">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Cambridge University
+            </span>
+          </div>
+          <div class="cert-glow" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SECTION 6: ACHIEVEMENTS ========== -->
+  <section id="achievements" class="section" aria-labelledby="achievements-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Milestones</span>
+        <h2 class="section-title" id="achievements-heading">Achievements</h2>
+        <p class="section-subtitle">Recognition and milestones that define my journey</p>
+      </div>
+
+      <div class="achievements-grid" id="achievements-grid" role="list">
+
+        <div class="achievement-card" role="listitem" id="ach-cgpa">
+          <div class="achievement-number">9.2</div>
+          <div class="achievement-content">
+            <h3>Outstanding CGPA</h3>
+            <p>Maintaining a stellar CGPA of 9.2 at KL University, consistently ranking among top performers in the Computer Science department.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">🏆</div>
+        </div>
+
+        <div class="achievement-card" role="listitem" id="ach-school">
+          <div class="achievement-number">598<span>/600</span></div>
+          <div class="achievement-content">
+            <h3>Near-Perfect School Score</h3>
+            <p>Achieved an outstanding 598 out of 600 marks in the 10th standard board examination, demonstrating exceptional academic discipline.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">🎯</div>
+        </div>
+
+        <div class="achievement-card" role="listitem" id="ach-inter">
+          <div class="achievement-number">90.5<span>%</span></div>
+          <div class="achievement-content">
+            <h3>Top Intermediate Result</h3>
+            <p>Secured 90.5% in Intermediate (MPC) at Narayana Junior College, building a strong foundation for engineering studies.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">📊</div>
+        </div>
+
+        <div class="achievement-card" role="listitem" id="ach-cloud">
+          <div class="achievement-number">4<span>+</span></div>
+          <div class="achievement-content">
+            <h3>Industry Certifications</h3>
+            <p>Earned 4+ industry-recognized certifications from Aviatrix, Oracle Cloud, and Cambridge University, validating cloud and professional skills.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">🎖️</div>
+        </div>
+
+        <div class="achievement-card" role="listitem" id="ach-projects">
+          <div class="achievement-number">3<span>+</span></div>
+          <div class="achievement-content">
+            <h3>Full-Stack Projects Delivered</h3>
+            <p>Successfully delivered 3+ full-stack production-grade projects using modern tech stacks including Spring Boot, React, and cloud-native tools.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">🚀</div>
+        </div>
+
+        <div class="achievement-card" role="listitem" id="ach-cambridge">
+          <div class="achievement-number" style="font-size:1.8rem;">CEFR</div>
+          <div class="achievement-content">
+            <h3>Cambridge Linguaskill</h3>
+            <p>Certified by Cambridge University through Linguaskill, demonstrating proficiency in English language communication for professional contexts.</p>
+          </div>
+          <div class="achievement-icon" aria-hidden="true">🌐</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo"><span class="logo-brackets">&lt;</span>SP<span class="logo-brackets">/&gt;</span></span>
+          <p>Building scalable, secure &amp; high-performance applications.</p>
+        </div>
+        <div class="footer-contact">
+          <h4>Get In Touch</h4>
+          <a href="mailto:2300031205cseh@gmail.com" id="footer-email">2300031205cseh@gmail.com</a>
+          <a href="tel:+916300397886" id="footer-phone">+91 6300397886</a>
+        </div>
+        <div class="footer-nav" role="navigation" aria-label="Footer navigation">
+          <h4>Navigate</h4>
+          <a href="#about" id="footer-nav-about">About</a>
+          <a href="#education" id="footer-nav-education">Education</a>
+          <a href="#skills" id="footer-nav-skills">Skills</a>
+          <a href="#projects" id="footer-nav-projects">Projects</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saraschandra Pathakota. Crafted with passion &amp; precision.</p>
+        <p class="footer-stack">Built with HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
